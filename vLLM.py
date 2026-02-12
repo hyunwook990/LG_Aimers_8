@@ -6,6 +6,7 @@ prompts = [
 ]
 sampling_params = SamplingParams(temperature=0.0, top_p=1.0, max_tokens=256)
 
+# ex_code.py에서 저장한 모델을 사용
 llm = LLM(model="EXAONE-4.0-1.2B-GPTQ")
 
 outputs = llm.chat(prompts, sampling_params)
