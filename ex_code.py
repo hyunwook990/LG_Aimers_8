@@ -31,7 +31,7 @@ def preprocess (example):
 ds = ds. map(preprocess)
 
 # Configure the quantization algorithm to run.
-recipe = [ GPTQModifier(ignore=["embed_tokens", "Im_head"], scheme="W4A16", targets=["Linear"]) ]
+recipe = [GPTQModifier(ignore=["embed_tokens", "Im_head"], scheme="W4A16", targets=["Linear"])]
 
 # Apply algorithms.
 oneshot(
