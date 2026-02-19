@@ -3,12 +3,13 @@
 - 첫블록 + 마지막 블록 + 마지막 -1 보호 -> 성능 하락
 
 **하이퍼파라미터 (성능 가장 좋음)**
-DAMPENING_FRAC = 0.02
-BLOCK_SIZE = 128
-MAX_SEQUENCE_LENGTH = 768
-CALIB = 19
+- DAMPENING_FRAC = 0.02
+- BLOCK_SIZE = 128
+- MAX_SEQUENCE_LENGTH = 768
+- CALIB = 19
 
 **calibration 데이터**
 - 0.594: take(half)로 96개만 가져옴
+
 
 
