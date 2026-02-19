@@ -17,5 +17,7 @@
 - MANTA-1M:EXAONE 계열 학습용 데이터셋
 - WikiText-2:위키 기반 일반 텍스트
 
-
+**내일 예정 02/20**
+- calibration 샘플 만들어서 저장해서 사용 (진행해서 현재 로컬에 다운받음 submit.zip)
+-  
 
