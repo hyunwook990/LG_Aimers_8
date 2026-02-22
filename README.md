@@ -7,4 +7,4 @@
  - 20260219 | quant_3.py | 0.4790385025
    - W4A16 FP16, TARGETS=["Linear"], IGNORE=["embed_tokens", "lm_head", "q_proj", "k_proj", 'v_proj", last 10 layers (20~29) MLP gate/up]
  - 20260222 | quant_4.py | 제출 오료(time over)
-   - fp8 후 lora
+   - calibration data: manta-1M + wikiText-2, fp8 후 lora
