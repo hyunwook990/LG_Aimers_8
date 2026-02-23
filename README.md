@@ -21,14 +21,15 @@
 - seed=42 일때가 가장 최고 성능 (7로 했을때 오히려 점수 하락 0.5788585387)
 
 **결과 도출**
-seed=42 가 최적의 샘플셋조합
-NUM_CALIBRATION_SAMPLES=192
+- seed=42 가 최적의 샘플셋조합
+- NUM_CALIBRATION_SAMPLES=192
 
 **실험 예정**
 - 1) MAX_SEQUENCE_LENGTH = 640 으로 바꾸기(지금 최고 점수 나온 코드에)
   2) MAX_SEQUENCE_LENGTH: 512 으로 바꾸기(지금 최고 점수 나온 코드에)
   3) MAX_SEQUENCE_LENGTH=640 & NUM_CALIBRATION_SAMPLES: 160 으로 바꾸기(지금 최고 점수 나온 코드에)
   4) SEED in [21, 33, 42, 77, 101, 202, 303, 404, 777] 으로 바꿔서 해보기 (시간 소요들지만 가장 가능성이 높아 보임 -> 이것도 역시 지금 최고 점수 나온 코드에)
+
 
 
 
