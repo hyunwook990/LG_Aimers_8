@@ -36,9 +36,8 @@ model = AutoModelForCausalLM.from_pretrained(
     MODEL_ID,
     torch_dtype=torch.bfloat16,
     # torch_dtype=torch.float16
-    device_map="auto",
 )
-model = model.to("cuda")
+model=model.to("cuda")
 
 print("[INFO] 모델/토크나이저 로드 완료")
 
